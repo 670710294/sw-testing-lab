@@ -1,5 +1,3 @@
-EP
-
 level, weight_kg, value_baht
 0, lesser than 0.1, invalid
 1, 1.0 to 5.0, 50 
@@ -14,8 +12,6 @@ level, distance_km, value_baht
 2, 51 to 200, +50
 3, 201 to 500, +100
 4, more than 500, +200
-
-BVA
 
 ค่าฝั่งล่าง, expected_output, ค่าฝั่งบน, expected_output
 0, invalid, 1.0, 50
